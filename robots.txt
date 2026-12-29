@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dustbygallery.github.io/fortnite-creative-aim-map-manager-map-databas/sitemap.xml
